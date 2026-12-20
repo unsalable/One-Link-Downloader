@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/unsalable/One-Link-Downloader/releases/latest"><img src="img/download-button.png" width="300" alt="Download for Windows"></a><br>
+  <a href="https://github.com/unsalable/One-Link-Downloader/releases/latest/download/OneLinkDownloader-Setup.exe"><img src="img/download-button.png" width="300" alt="Download for Windows"></a><br>
   <sub>Windows 10 and 11 · free</sub>
 </p>
 
